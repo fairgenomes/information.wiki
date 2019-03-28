@@ -1,0 +1,1 @@
+WP1: Unifying workflow and manual to promote FAIRness of NGS data
