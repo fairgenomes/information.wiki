@@ -7,3 +7,6 @@ Welcome to the FAIR genomes wiki!
 [WP5: Technical solutions to enable FAIR NGS data and support implementation of the guideline](https://github.com/fairgenomes/wiki/wiki/WP5)  
 [WP6: Sustainability and dissemination](https://github.com/fairgenomes/wiki/wiki/WP6)  
 [WP7: Project coordination and reporting ](https://github.com/fairgenomes/wiki/wiki/WP7)  
+
+[Stream 1 (WP1+4+6+7): Requirement analysis](https://github.com/fairgenomes/wiki/wiki/requirements)
+[Stream 2 (WP1+2+3+5): Inventory of available tools and infrastructure supporting FAIR data stewardship of genomics data](https://github.com/fairgenomes/wiki/wiki/Stream2)
