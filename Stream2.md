@@ -25,4 +25,6 @@
 ## Collaborative analysis environments ## 
 - Digital Research Environment
 
-
+## Miscellaneous
+- Minutes from last BYOD on genomics data in Utrecht: [GoogleDoc with report](https://docs.google.com/document/d/1taCdDT0OFn8YHWFc9ykZYTB4LDRQnm5xrJhMe5SMm50/edit)
+- Report from last BYOD on genomics data in Utrecht: [Report](https://www.dtls.nl/wp-content/uploads/2017/09/BYOD-OncoXL-June-2017-report.pdf])
