@@ -10,6 +10,12 @@
 ### For genomics data ###
 - [SWAT4LS paper on annotation of genomic variant data](http://ceur-ws.org/Vol-1546/paper_20.pdf)
 - [Semantic mutalyzer](https://github.com/mutalyzer/semantic-mutalyzer)
+- Hospital IT is using HL7 (https://www.hl7.org/fhir/genomics.html), e.g., Bram Wesselo (LUMC-ICT)
+### Maybe compare current data models used in different studies ###
+So that we can see if we can align the design?
+- BBMRI-omics MDB schema
+- Andrew Stubbs has a few 
+- Morris' group
 
 ## Tooling for FAIRification ##
 - [OpenRefine](http://openrefine.org/)
@@ -19,8 +25,10 @@
 
 ## Workflow systems ##
 - Galaxy: MyFAIR analysis
-- Taverna
+- ~~Taverna~~
 - Nextflow
+- Snakemake
+- WDL/Cromwell
 
 ## Collaborative analysis environments ## 
 - Digital Research Environment
