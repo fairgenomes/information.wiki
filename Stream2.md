@@ -5,12 +5,29 @@
 - [The experimental factor ontology (EFO)](https://www.ebi.ac.uk/efo)
 ### For assays ###
 - [The experimental factor ontology (EFO)](https://www.ebi.ac.uk/efo)
+- [ISA - Investigation Study Assay framework](https://isa-tools.org)
 ### For data processing ###
-- [EDAM ontology](http://edamontology.org) 
+- [EDAM ontology](http://edamontology.org)
+- [NGSOnto](https://bioportal.bioontology.org/ontologies/NGSONTO)
+### For phenotypes ###
+- [Human Phenotype Ontology](https://hpo.jax.org)
 ### For genomics data ###
 - [SWAT4LS paper on annotation of genomic variant data](http://ceur-ws.org/Vol-1546/paper_20.pdf)
 - [Semantic mutalyzer](https://github.com/mutalyzer/semantic-mutalyzer)
 - Hospital IT is using HL7 (https://www.hl7.org/fhir/genomics.html), e.g., Bram Wesselo (LUMC-ICT)
+- [Sequence Ontology](http://www.sequenceontology.org)
+- [VariO](http://variationontology.org)
+- [rVCF for variant interpretation, see Chapter 7](https://www.rug.nl/research/portal/files/51708926/Complete_thesis.pdf)
+### For rare diseases ###
+- [Online Mendelian Inheritance in Man](https://www.omim.org)
+- [Orphanet](https://www.orpha.net)
+- [ICD10](https://class.whofic.nl/browser.aspx)
+### For genes/transcipts ###
+- [HUGO Gene Nomenclature Committee](https://www.genenames.org)
+- [RefSeq](https://www.ncbi.nlm.nih.gov/refseq/about/human)
+- [Ensembl](https://www.ensembl.org/info/genome/genebuild/genome_annotation.html)
+### For web databases ###
+- [BioSchemas](https://bioschemas.org)
 ### Maybe compare current data models used in different studies ###
 So that we can see if we can align the design?
 - BBMRI-omics MDB schema
@@ -20,8 +37,14 @@ So that we can see if we can align the design?
 ## Tooling for FAIRification ##
 - [OpenRefine](http://openrefine.org/)
 - [FAIRifier and metadata annotator](https://www.dtls.nl/fair-data/find-fair-data-tools/)
+- [Biobankconnect](https://www.ncbi.nlm.nih.gov/pubmed/25361575)
+- [SORTA](https://www.ncbi.nlm.nih.gov/pubmed/26385205)
+- [FAIRDOM](https://fair-dom.org)
 
-## Data catalogues ##
+## Data & tool catalogues ##
+- [Dataverse](https://dataverse.nl)
+- [OpenPHACTS](http://www.openphactsfoundation.org)
+- [bio.tools](https://bio.tools)
 
 ## Workflow systems ##
 - Galaxy: MyFAIR analysis
