@@ -18,6 +18,7 @@
 - [Sequence Ontology](http://www.sequenceontology.org)
 - [VariO](http://variationontology.org)
 - [rVCF for variant interpretation, see Chapter 7](https://www.rug.nl/research/portal/files/51708926/Complete_thesis.pdf)
+- [GA4GH genomics data toolkit](https://www.ga4gh.org/genomic-data-toolkit)
 ### For rare diseases ###
 - [Online Mendelian Inheritance in Man](https://www.omim.org)
 - [Orphanet](https://www.orpha.net)
@@ -32,7 +33,7 @@
 So that we can see if we can align the design?
 - BBMRI-omics MDB schema
 - Andrew Stubbs has a few 
-- Morris' group
+- [MOLGENIS RD3](https://docs.google.com/document/d/1RfPlX_jeTjGyPiy9DYUSAFqfqZuOZI2EHgwir6w87s8/edit)
 
 ## Tooling for FAIRification ##
 - [OpenRefine](http://openrefine.org/)
@@ -41,11 +42,15 @@ So that we can see if we can align the design?
 - [SORTA](https://www.ncbi.nlm.nih.gov/pubmed/26385205)
 - [FAIRDOM](https://fair-dom.org)
 - [FAIR Evaluation Services](https://fairsharing.github.io/FAIR-Maturity-FrontEnd/#!/)
+- [Cafe Variome](https://www.cafevariome.org)
+- [PhenoPackets](http://phenopackets.org/)
 
 ## Data & tool catalogues ##
 - [Dataverse](https://dataverse.nl)
 - [OpenPHACTS](http://www.openphactsfoundation.org)
 - [bio.tools](https://bio.tools)
+- [MOLGENIS Omics Explorer](https://omics-explorer.bbmri.nl)
+- [MOLGENIS Variant Catalogue](https://molgenis.org/vkgl)
 
 ## Workflow systems ##
 - Galaxy: MyFAIR analysis
@@ -60,3 +65,5 @@ So that we can see if we can align the design?
 ## Miscellaneous
 - Minutes from last BYOD on genomics data in Utrecht: [GoogleDoc with report](https://docs.google.com/document/d/1taCdDT0OFn8YHWFc9ykZYTB4LDRQnm5xrJhMe5SMm50/edit)
 - Report from last BYOD on genomics data in Utrecht: [Report](https://www.dtls.nl/wp-content/uploads/2017/09/BYOD-OncoXL-June-2017-report.pdf])
+- [GA4GH clinical and phenotypic data capture](https://www.ga4gh.org/work_stream/clinical-phenotypic-data-capture-2)
+- [GA4GH discovery](https://www.ga4gh.org/work_stream/discovery)
