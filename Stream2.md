@@ -40,6 +40,7 @@ So that we can see if we can align the design?
 - [Biobankconnect](https://www.ncbi.nlm.nih.gov/pubmed/25361575)
 - [SORTA](https://www.ncbi.nlm.nih.gov/pubmed/26385205)
 - [FAIRDOM](https://fair-dom.org)
+- [FAIR Evaluation Services](https://fairsharing.github.io/FAIR-Maturity-FrontEnd/#!/)
 
 ## Data & tool catalogues ##
 - [Dataverse](https://dataverse.nl)
