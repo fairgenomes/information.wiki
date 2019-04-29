@@ -60,7 +60,7 @@ So that we can see if we can align the design?
 - WDL/Cromwell
 
 ## Collaborative analysis environments ## 
-- Digital Research Environment
+- Digital Research Environment ([Link Radboudumc DRE](https://www.radboudumc.nl/dre))
 
 ## Miscellaneous
 - Minutes from last BYOD on genomics data in Utrecht: [GoogleDoc with report](https://docs.google.com/document/d/1taCdDT0OFn8YHWFc9ykZYTB4LDRQnm5xrJhMe5SMm50/edit)
