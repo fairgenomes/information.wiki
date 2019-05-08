@@ -27,7 +27,7 @@
 - [HUGO Gene Nomenclature Committee](https://www.genenames.org)
 - [RefSeq](https://www.ncbi.nlm.nih.gov/refseq/about/human)
 - [Ensembl](https://www.ensembl.org/info/genome/genebuild/genome_annotation.html)
-### For web databases ###
+### For models, web databases ###
 - [BioSchemas](https://bioschemas.org)
 ### Maybe compare current data models used in different studies ###
 So that we can see if we can align the design?
