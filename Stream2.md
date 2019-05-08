@@ -16,11 +16,15 @@
 ### For genomics data ###
 - [SWAT4LS paper on annotation of genomic variant data](http://ceur-ws.org/Vol-1546/paper_20.pdf)
 - [Semantic mutalyzer](https://github.com/mutalyzer/semantic-mutalyzer)
-- Hospital IT is using HL7 (https://www.hl7.org/fhir/genomics.html), e.g., Bram Wesselo (LUMC-ICT)
+- Mutalyzer generic variant model (in preparation)
+- Hospital IT is using [HL7](https://www.hl7.org/fhir/genomics.html), e.g., Bram Wesselo (LUMC-ICT)
 - [Sequence Ontology](http://www.sequenceontology.org)
 - [VariO](http://variationontology.org)
 - [rVCF for variant interpretation, see Chapter 7](https://www.rug.nl/research/portal/files/51708926/Complete_thesis.pdf)
 - [GA4GH genomics data toolkit](https://www.ga4gh.org/genomic-data-toolkit)
+- [Reference Sequence Annotation ontology](http://bioportal.bioontology.org/ontologies/RSA)
+- [Genome Component ontology](http://bioportal.bioontology.org/ontologies/GCO)
+- Paper [Preserving sequence annotations across reference sequences](https://jbiomedsem.biomedcentral.com/articles/10.1186/2041-1480-5-S1-S6)
 ### For rare diseases ###
 - [Online Mendelian Inheritance in Man](https://www.omim.org)
 - [Orphanet](https://www.orpha.net)
@@ -46,6 +50,7 @@ So that we can see if we can align the design?
 - [FAIR Evaluation Services](https://fairsharing.github.io/FAIR-Maturity-FrontEnd/#!/)
 - [Cafe Variome](https://www.cafevariome.org)
 - [PhenoPackets](http://phenopackets.org/)
+- [Mutalyzer](https://mutalyzer.nl)
 
 ## Data & tool catalogues ##
 - [Dataverse](https://dataverse.nl)
@@ -53,6 +58,7 @@ So that we can see if we can align the design?
 - [bio.tools](https://bio.tools)
 - [MOLGENIS Omics Explorer](https://omics-explorer.bbmri.nl)
 - [MOLGENIS Variant Catalogue](https://molgenis.org/vkgl)
+- Varda full genome variant frequency database (in preparation)
 
 ## Workflow systems ##
 - Galaxy: MyFAIR analysis
@@ -63,6 +69,10 @@ So that we can see if we can align the design?
 
 ## Collaborative analysis environments ## 
 - Digital Research Environment ([Link Radboudumc DRE](https://www.radboudumc.nl/dre))
+
+## Data management
+- [iRODS](https://irods.org/)
+- LUMC API infrastructure (includes verification of metadata schemas and checksum checks)
 
 ## Miscellaneous
 - Minutes from last BYOD on genomics data in Utrecht: [GoogleDoc with report](https://docs.google.com/document/d/1taCdDT0OFn8YHWFc9ykZYTB4LDRQnm5xrJhMe5SMm50/edit)
