@@ -5,6 +5,8 @@
 - [The experimental factor ontology (EFO)](https://www.ebi.ac.uk/efo)
 ### For consents / data licenses ###
 - [ADA-M](https://github.com/ga4gh/ADA-M)
+### For data use conditions ###
+- [Data Use Ontology (DUO)] (https://www.ebi.ac.uk/ols/ontologies/duo)
 ### For assays ###
 - [The experimental factor ontology (EFO)](https://www.ebi.ac.uk/efo)
 - [ISA - Investigation Study Assay framework](https://isa-tools.org)
