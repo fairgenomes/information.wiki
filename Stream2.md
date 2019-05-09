@@ -81,4 +81,4 @@ So that we can see if we can align the design?
 - [GA4GH discovery](https://www.ga4gh.org/work_stream/discovery)
 
 # Minutes Teleconferences #
-- [2019-05-09](https://github.com/fairgenomes/information/wiki/wiki/Stream2/minutes_2019_05_09)
+- [2019-05-09](https://github.com/fairgenomes/information/wiki/Stream2/minutes_2019_05_09)
