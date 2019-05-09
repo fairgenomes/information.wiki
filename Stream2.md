@@ -79,3 +79,6 @@ So that we can see if we can align the design?
 - Report from last BYOD on genomics data in Utrecht: [Report](https://www.dtls.nl/wp-content/uploads/2017/09/BYOD-OncoXL-June-2017-report.pdf])
 - [GA4GH clinical and phenotypic data capture](https://www.ga4gh.org/work_stream/clinical-phenotypic-data-capture-2)
 - [GA4GH discovery](https://www.ga4gh.org/work_stream/discovery)
+
+# Minutes Teleconferences #
+- [2019-05-09](https://github.com/fairgenomes/information/wiki/Stream2/minutes_2019_05_09)
