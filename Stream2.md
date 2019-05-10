@@ -80,7 +80,7 @@ So that we can see if we can align the design?
 
 ## Miscellaneous
 - Minutes from last BYOD on genomics data in Utrecht: [GoogleDoc with report](https://docs.google.com/document/d/1taCdDT0OFn8YHWFc9ykZYTB4LDRQnm5xrJhMe5SMm50/edit)
-- Report from last BYOD on genomics data in Utrecht: [Report](https://www.dtls.nl/wp-content/uploads/2017/09/BYOD-OncoXL-June-2017-report.pdf])
+- Report from last BYOD on genomics data in Utrecht: [Report](https://www.dtls.nl/wp-content/uploads/2017/09/BYOD-OncoXL-June-2017-report.pdf)
 - [GA4GH clinical and phenotypic data capture](https://www.ga4gh.org/work_stream/clinical-phenotypic-data-capture-2)
 - [GA4GH discovery](https://www.ga4gh.org/work_stream/discovery)
 
