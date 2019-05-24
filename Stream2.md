@@ -41,7 +41,7 @@ _This is joint work between the FAIRgenomes project, the Dutch X-omics initiativ
 - [BioSchemas](https://bioschemas.org)
 ### Maybe compare current data models used in different studies ###
 So that we can see if we can align the design?
-- BBMRI-omics MDB schema
+- [BBMRI-omics MDB schema](https://drive.google.com/drive/folders/1KDNjILVlLT5A5RS-Lrt0-pzxzH4XXj71?usp=sharing)
 - Andrew Stubbs has a few 
 - [MOLGENIS RD3](https://docs.google.com/document/d/1RfPlX_jeTjGyPiy9DYUSAFqfqZuOZI2EHgwir6w87s8/edit)
 
