@@ -3,6 +3,7 @@ Within Stream 1 it is currently being discussed which metadata should be capture
 
 # Meeting minutes #
 [Tel conference 4-4-2019](https://drive.google.com/open?id=18-94dwUUKDSoGKxE_VGPPMjsRC-_2M8O)
+[Tel conference 15-5-2019](https://docs.google.com/document/d/1bcaegLz-GOikBpHxYRUK9fb8mjAMiy6k/edit)
 
 
 # Overview of Requirements # 
