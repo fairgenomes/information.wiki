@@ -1,6 +1,6 @@
 # Inventory of tools and infrastructure for genome data FAIRification #
 
-_This is joint work between the FAIRgenomes project, the Dutch X-omics initiative and the United against Metabolic Diseases (UMD) project_
+_This is joint work between the FAIRgenomes project, the Netherlands X-omics initiative and the United against Metabolic Diseases (UMD) project_
 
 ## Semantic models and ontologies ##
 ### For samples ###
