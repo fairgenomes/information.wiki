@@ -1,5 +1,5 @@
 Welcome to the wiki of the FAIR genomes project. 
-FAIR genomes is a project made possible by a [ZonMw subsidy](https://www.zonmw.nl/nl/onderzoek-resultaten/geneesmiddelen/programmas/project-detail/personalised-medicine/fair-genomes-a-national-guideline-to-promote-optimal-reuse-of-ngs-data-in-research-and-healthcare/verslagen/). Within the project we aim to develop a national guideline to promote optimal (re)use of NGS data in research and healthcare.
+FAIR genomes is a project made possible by a [ZonMw subsidy](https://www.zonmw.nl/nl/onderzoek-resultaten/geneesmiddelen/programmas/project-detail/personalised-medicine/fair-genomes-a-national-guideline-to-promote-optimal-reuse-of-ngs-data-in-research-and-healthcare/verslagen/). Within the project we aim to develop a national guideline to promote optimal (re)use of NGS data in research and healthcare. The [kick-off](https://github.com/fairgenomes/information/wiki/Kickoff-meeting) meeting was held at february 27th 2019.
 
 The project is divided into seven work packages that work together within two streams:
 
