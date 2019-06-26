@@ -1,1 +1,1 @@
-on the 27th of february 2019, we had the kickoff meeting for the FAIRgenomes project. The minutes can be found (here){https://drive.google.com/drive/u/0/folders/1nIUrQPerCKzMpd2bXHjHBiiURFnual3s}
+on the 27th of february 2019, we had the kickoff meeting for the FAIRgenomes project. The minutes can be found [here](https://drive.google.com/drive/u/0/folders/1nIUrQPerCKzMpd2bXHjHBiiURFnual3s).
