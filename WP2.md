@@ -9,7 +9,7 @@ now responsible? What is the clinical context for obtaining this sample? Which t
 
 ### Relevant tools
 
-* Patient Phenotypes
+#### Patient Phenotypes
 
 
 HPO, ICD10, ORDO, HL7-FHIR (HIS), Phenopackets, SNOMED-CT, UMLS
