@@ -14,17 +14,17 @@ now responsible? What is the clinical context for obtaining this sample? Which t
 
 HPO, ICD10, ORDO, HL7-FHIR (HIS), Phenopackets, SNOMED-CT, UMLS
 
-* Samples
+#### Samples
 
 
 SnowMed EFO; LOINC; SNOMED-CT
 
-* Assays
+#### Assays
 
 
 EFO, ISA
 
-* Data Processing
+#### Data Processing
 
 
 EDAM; NGSOnto
