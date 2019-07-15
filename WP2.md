@@ -35,6 +35,10 @@ EDAM; NGSOnto
 
 
 ## Participants
+
+**WP Lead: ** Peter-Bram 't Hoen
+
+**WP Members: ** Gurnoor Singh
 <!--
 Wendy van zelst (May be)
 
