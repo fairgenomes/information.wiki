@@ -10,7 +10,7 @@ This work package would focus on fairification of clinical phenotypic data.
 ## Deliverables
 
 ## Participants
-
+<!--
 Wendy van zelst (May be)
 
 Jereon van Reeuwijk (May be)
@@ -24,6 +24,6 @@ Marielle van ghein
 Jereon Bellian
 
 Mateusz Kuzak (organise BYOD)
-
+-->
 ## References
 
