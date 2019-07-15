@@ -11,5 +11,18 @@ This work package would focus on fairification of clinical phenotypic data.
 
 ## Participants
 
+Wendy van zelst (May be)
+
+Jereon van Reeuwijk (May be)
+
+Stefan Willens (May be)
+
+Lieneke Steeghs
+
+Marielle van ghein
+
+Jereon Bellian
+
+
 ## References
 
