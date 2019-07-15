@@ -36,23 +36,31 @@ EDAM; NGSOnto
 
 ## Participants
 
-**WP Lead:** Peter-Bram 't Hoen
+**WP Lead:** Peter-Bram 't Hoen (RadboudUMC)
 
-**WP Members:** Gurnoor Singh
-<!--
-Wendy van zelst (May be)
+**WP Members:** Gurnoor Singh (RadboudUMC), Morris Swertz (UMCG), Joeri van der Velde (UMCG), Marielle van Gijn (UMCU)
 
-Jereon van Reeuwijk (May be)
-
-Stefan Willens (May be)
-
-Lieneke Steeghs
-
-Marielle van ghein
-
-Jereon Bellian
-
-Mateusz Kuzak (organise BYOD)
+possible participants
+* Nienke van der Stoep (LUMC)
+* Lieneke Steeghs
+* Lisenka Vissers
+* Marcel Nelen (RadboudUMC)
+* Stefan Willems (PALGA)
+* Marco Roos (LUMC)
+* Geert Frederix (UMCU)
+* Jeroen Laros
+* Leon Mei (LUMC)
+* Daoud Sie (VUMC)
+* Andrew Stubbs
+* Saskia Hiltemann (ErasmusMC)
+* Katy Wolstencroft (UL-LIACS)
+* Erik van Iperen (AMC)
+* Folkert Asselbergs (UMCU)
+* Joris van Montfrans (UMCU)
+* Rolf Sijmons (UMCG)
+* Wendy van zelst 
+* Jereon van Reeuwijk 
+* Mateusz Kuzak (organise BYOD)
 -->
 ## References
 
