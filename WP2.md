@@ -15,12 +15,18 @@ This work package would focus on fairification of clinical phenotypic data.
 HPO, ICD10, ORDO, HL7-FHIR (HIS), Phenopackets, SNOMED-CT, UMLS
 
 * Samples
+
+
 SnowMed EFO; LOINC; SNOMED-CT
 
 * Assays
+
+
 EFO, ISA
 
 * Data Processing
+
+
 EDAM; NGSOnto
 
 
