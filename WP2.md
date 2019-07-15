@@ -23,6 +23,7 @@ Marielle van ghein
 
 Jereon Bellian
 
+Mateusz Kuzak (organise BYOD)
 
 ## References
 
