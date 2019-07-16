@@ -41,6 +41,7 @@ EDAM; NGSOnto
 * [Personal Health Train](https://www.dtls.nl/fair-data/personal-health-train/)
 * [PhenoPackets](http://phenopackets.org/)
 * [MOLGENIS suite](https://bio.tools/molgenis)
+* [Fair Data Point](https://github.com/FAIRDataTeam/FAIRDataPoint-Spec) 
 
 
 ## Milestones
