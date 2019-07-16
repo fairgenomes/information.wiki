@@ -31,8 +31,12 @@ EDAM; NGSOnto
 
 #### Similar initiatives
 * [GA4GH](https://www.ga4gh.org/)
-
-
+* [EJP]()
+* [Solve-RD](http://solve-rd.eu/)
+* [FAIRsharing.org](https://fairsharing.org/)
+* [BioSchemas](https://bioschemas.org/)
+* [BioPortal](https://bioportal.bioontology.org/)
+*  [Personal Health Train](https://www.dtls.nl/fair-data/personal-health-train/)
 ## Milestones
 1. **Detailed overview** of the current 'sample to data' process
 2. **Step-by-step description of (meta)data** used to capture key information in current and envisioned NGS data flow situation
