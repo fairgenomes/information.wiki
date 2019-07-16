@@ -29,11 +29,8 @@ EFO, ISA
 
 EDAM; NGSOnto
 
-
-## Deliverables
-1. Requirements and best practices
-2. Package workflow, modeular framework
-3. provide computer-readable meta(data) of sample specifications, lab procedures, diagnostics and clinical context in relation to NGS
+#### Similar initiatives
+* [GA4GH](https://www.ga4gh.org/)
 
 
 ## Milestones
@@ -41,15 +38,6 @@ EDAM; NGSOnto
 2. **Step-by-step description of (meta)data** used to capture key information in current and envisioned NGS data flow situation
 3. **Guideline for NGS data producers** which meta data resources should be incorporated into existing workflows to reach a higher FAIRness
 4. **Evaluation** of feasibility and pilot implementation of this guideline in practice for multiple partners to recommend next steps to increase uptake and FAIR compliance across partners and globally
-
-
-
-
-
-
-
-
-
 
 ## Team
 **WP Lead:** Peter-Bram 't Hoen (RadboudUMC)
