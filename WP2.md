@@ -80,13 +80,16 @@ possible participants
 -->
 ## References 
 
-## Open Discussions
+## Discussion about similar initiatives 
 ### Phenopackets
+####Pros
 * A PhenoPacket links detailed phenotype descriptions with disease, patient, and genetic information, enabling clinicians, biologists, and disease and drug researchers to build more complete models of disease. 
 ** phenotypic abnormalities a disease in diseased state
  ** patient information, for example details about age, sex, onset, and evidence.
 * Phenopackets are represented in PXF (Phenotype exchange format) files. May be encoded in JSON or YML. 
 * Phenopackets uses standard Ontologies likes....
+####Cons
+
 
 
 
