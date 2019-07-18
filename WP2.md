@@ -104,6 +104,9 @@ possible participants
 ##### Cons
 
 
+#### [SNOMEDCT](https://bioportal.bioontology.org/ontologies/SNOMEDCT/?p=summary) 
+* https://www.ncbi.nlm.nih.gov/pubmed/30157499
+
 
 
 ### For data access 
