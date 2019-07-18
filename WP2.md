@@ -119,5 +119,9 @@ The (GA4GH) Data Use Ontology (DUO) includes terms describing data use condition
 
 
 ## For assay sampling 
-#### EFO
+#### Experimental Factor Ontology (EFO) 
+* The scope of EFO is to support the annotation, analysis and visualization of data handled by many groups at the EBI and as the core ontology for Open Targets. EFO is developed by the EMBL-EBI Samples, Phenotypes and Ontologies Team (SPOT). We also add terms for external users when requested.
+
+
 #### ISA-tools https://isa-tools.org/ 
+* Open source ISA framework and tools help to manage an increasingly diverse set of life science, environmental and biomedical experiments that employing one or a combination of technologies.
