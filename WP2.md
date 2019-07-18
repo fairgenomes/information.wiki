@@ -36,7 +36,7 @@ EDAM; NGSOnto
 * [FAIRsharing.org](https://fairsharing.org/)
 * [BioSchemas](https://bioschemas.org/)
 * [BioPortal](https://bioportal.bioontology.org/)
-..*[NGSOnto](https://bioportal.bioontology.org/ontologies/NGSONTO)
+..* [NGSOnto](https://bioportal.bioontology.org/ontologies/NGSONTO)
 ..* [Sequence Ontology](https://bioportal.bioontology.org/ontologies/SEQ)
 * [Personal Health Train](https://www.dtls.nl/fair-data/personal-health-train/)
 * [PhenoPackets](http://phenopackets.org/)
