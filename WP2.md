@@ -82,15 +82,17 @@ possible participants
 
 ## Discussion about similar initiatives 
 
-### Human Phenotype Ontology
+## For Phenotypic data collections
+
+#### Human Phenotype Ontology
 * The Human Phenotype Ontology (HPO) provides a standardized vocabulary of phenotypic abnormalities encountered in human disease.
 * HPO currently contains over 13,000 terms and over 156,000 annotations to hereditary diseases. 
 * [Overview of tools using HPO](https://hpo.jax.org/app/tools/overview)
 
 
-### Phenopackets 
+#### Phenopackets 
 **github:** https://github.com/phenopackets
-#### Pros
+##### Pros
 * A PhenoPacket links detailed phenotype descriptions with disease, patient, and genetic information, enabling clinicians, biologists, and disease and drug researchers to build more complete models of disease. 
 ** phenotypic abnormalities a disease in diseased state
  ** patient information, for example details about age, sex, onset, and evidence.
@@ -99,9 +101,13 @@ possible participants
      * HPO
 * Example for bladder cancer (https://github.com/phenopackets/phenopacket-schema/blob/master/docs/cancer-example.rst)
 
-#### Cons
+##### Cons
 
 
 
 
+## For data access
 
+
+
+## For sampling data
