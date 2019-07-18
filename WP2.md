@@ -82,7 +82,7 @@ possible participants
 
 ## Discussion about similar initiatives 
 
-## For Phenotypic data collections
+### For Phenotypic data collections
 
 #### Human Phenotype Ontology
 * The Human Phenotype Ontology (HPO) provides a standardized vocabulary of phenotypic abnormalities encountered in human disease.
@@ -106,8 +106,12 @@ possible participants
 
 
 
-## For data access
+### For data access 
+#### G4GH Consent  & Data use Ontology
+#### ADAM
 
 
 
-## For sampling data
+## For assay sampling 
+#### EFO
+#### ISA-tools https://isa-tools.org/ 
