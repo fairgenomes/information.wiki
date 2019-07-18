@@ -83,6 +83,10 @@ possible participants
 ## Discussion about similar initiatives 
 
 ### Human Phenotype Ontology
+* The Human Phenotype Ontology (HPO) provides a standardized vocabulary of phenotypic abnormalities encountered in human disease.
+* HPO currently contains over 13,000 terms and over 156,000 annotations to hereditary diseases. 
+* [Overview of tools using HPO](https://hpo.jax.org/app/tools/overview)
+
 
 ### Phenopackets 
 **github:** https://github.com/phenopackets
