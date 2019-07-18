@@ -81,6 +81,9 @@ possible participants
 ## References 
 
 ## Discussion about similar initiatives 
+
+### Human Phenotype Ontology
+
 ### Phenopackets 
 **github:** https://github.com/phenopackets
 #### Pros
@@ -89,6 +92,7 @@ possible participants
  ** patient information, for example details about age, sex, onset, and evidence.
 * Phenopackets are represented in PXF (Phenotype exchange format) files. May be encoded in JSON or YML. 
 * Phenopackets uses standard Ontologies likes....
+     *HPO
 * Example for bladder cancer (https://github.com/phenopackets/phenopacket-schema/blob/master/docs/cancer-example.rst)
 
 #### Cons
