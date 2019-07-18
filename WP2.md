@@ -107,7 +107,13 @@ possible participants
 
 
 ### For data access 
-#### G4GH Consent  & Data use Ontology
+#### (G4GH) Data use Ontology (DUO)
+
+The (GA4GH) Data Use Ontology (DUO) includes terms describing data use conditions, particularly for research data in the health/clinical/biomedical domain.
+
+* https://www.ebi.ac.uk/ols/ontologies/duo | http://purl.obolibrary.org/obo/duo.owl
+* DUO is an ontology which represent data use conditions. It allows to semantically tag datasets with restriction about their usage, making them discoverable automatically based on the authorization level of users, or intended usage.
+
 #### ADAM
 
 
