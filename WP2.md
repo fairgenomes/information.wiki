@@ -105,8 +105,11 @@ possible participants
 
 
 #### [SNOMEDCT](https://bioportal.bioontology.org/ontologies/SNOMEDCT/?p=summary) 
+##### Pros
 * https://www.ncbi.nlm.nih.gov/pubmed/30157499
 
+
+##### Cons
 
 
 ### For data access 
