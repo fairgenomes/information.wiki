@@ -82,6 +82,7 @@ possible participants
 
 ## Discussion about similar initiatives 
 ### Phenopackets
+**github:** https://github.com/phenopackets
 #### Pros
 * A PhenoPacket links detailed phenotype descriptions with disease, patient, and genetic information, enabling clinicians, biologists, and disease and drug researchers to build more complete models of disease. 
 ** phenotypic abnormalities a disease in diseased state
