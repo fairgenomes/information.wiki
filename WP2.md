@@ -81,7 +81,7 @@ possible participants
 ## References 
 
 ## Discussion about similar initiatives 
-### Phenopackets ![alt text](https://camo.githubusercontent.com/5f923e39fd449ff2646098b16178ca6e62d259f0/687474703a2f2f7068656e6f7061636b6574732e6f72672f736974652f5068656e6f5061636b6574735f4c6f676f2e706e67 = 25x "Phenopackets logo")
+### Phenopackets ![alt text](https://camo.githubusercontent.com/5f923e39fd449ff2646098b16178ca6e62d259f0/687474703a2f2f7068656e6f7061636b6574732e6f72672f736974652f5068656e6f5061636b6574735f4c6f676f2e706e67 "Phenopackets logo"; width: 200px;)
 
 **github:** https://github.com/phenopackets
 #### Pros
