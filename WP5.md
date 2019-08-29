@@ -1,4 +1,4 @@
-# WP5: Technical solutions reference implementations
+# WP5: Technical solutions and reference implementations
 
 ## Background and scope
 This WP aims to harmonize, evaluate and make recommendations for the use of
