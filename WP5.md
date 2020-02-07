@@ -74,4 +74,4 @@ Variant descriptions:
 - GA4GH.
 
 ## Presentation
-The slides to the progress presentation on the reference implementation projects can be found [here](https://drive.google.com/drive/u/0/folders/1Z6tjh5v_a2f-SxHKrizQE7aSh6jbwOs6).
+The slides to the progress presentation on the reference implementation projects can be found [here](https://docs.google.com/presentation/d/1ZwnAPRcASZi189DhyUaq1Qfw4c01Ctxa/edit#slide=id.p1).
