@@ -74,4 +74,4 @@ Variant descriptions:
 - GA4GH.
 
 ## Presentation
-The slides to the progress presentation on the reference implementation projects can be found [here](https://docs.google.com/presentation/d/1ZwnAPRcASZi189DhyUaq1Qfw4c01Ctxa/edit#slide=id.p1).
+The slides to the progress presentation on the reference implementation projects presented at the FAIRgenomes meeting of 06-02-2020 can be found [here](https://docs.google.com/presentation/d/1ZwnAPRcASZi189DhyUaq1Qfw4c01Ctxa/edit#slide=id.p1).
