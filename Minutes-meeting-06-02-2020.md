@@ -14,6 +14,7 @@ Utrecht Vredenburg
 -Next steps for guidelines
 
 [FAIR genome wiki](https://github.com/fairgenomes/information/wiki)
+
 [FAIR genome spreadsheet stakeholder needs](https://docs.google.com/spreadsheets/d/1rnLsmE62t15jCwJfx4mCL5USYSeiXNctCA0XPcgprds/edit#gid=792854265) 
 
 
