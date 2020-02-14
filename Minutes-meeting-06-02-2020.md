@@ -1,9 +1,9 @@
-FAIR genome meeting F2F
+#FAIR genome meeting F2F
 Utrecht Vredenburg
 6th February 2020
 
 
-Planned Agenda: 
+##Planned Agenda: 
 -Presentation results so far of each WP
                                 -what has been done
                                 -what still needs to be done
@@ -13,16 +13,15 @@ Planned Agenda:
 -Connecting to daily practice (VKGL, VKGN, KMBP……)
 -Next steps for guidelines
 
-FAIR genome wiki: https://github.com/fairgenomes/information/wiki 
-FAIR genome spreadsheet stakeholder needs:
-https://docs.google.com/spreadsheets/d/1rnLsmE62t15jCwJfx4mCL5USYSeiXNctCA0XPcgprds/edit#gid=792854265 
+[FAIR genome wiki](https://github.com/fairgenomes/information/wiki)
+[FAIR genome spreadsheet stakeholder needs](https://docs.google.com/spreadsheets/d/1rnLsmE62t15jCwJfx4mCL5USYSeiXNctCA0XPcgprds/edit#gid=792854265) 
 
 
 Attendance: nienke vd stoep, terry vrijenhoek ,janneke Weiss, jasmin bohmer, saskia hilteman, david van zessen, daoud sie, hinri kerstens, patrick Kemmeren, dieuwke roelofs-prins, lennart Johansson, daphne Stemkens, susanne rebers, gurnoor singh, joeri vd velde, jeroen Belien, esther van enckevort; marielle van gijn
 
 Minutes by: Jasmin Boehmer, UMCU
-Minutes:
 
+##Minutes
 - welcome
 - intro round of the meeting members
 	-> a few new and external participants that want to be involved 
@@ -32,7 +31,7 @@ Minutes:
 
 
  
-Progress WP1: presented by Jeroen				13:25
+##Progress WP1: presented by Jeroen				13:25
 > UP UNTIL NOW:
 Ppt slides on Github
 - the “Draft of Recommendations for WGS in genome diagnostics for rare disease” should be part of the FAIR genome project, suggested by Jeroen
@@ -65,9 +64,7 @@ Ppt slides on Github
 - Jeroen suggest to add another spread-sheet map to collect all relevant projects that all FAIR genome members are involved in to enable synergies
 - Jeroen asks to collect and gather all relevant guidelines, doesn't matter how small they are
 
- 
-
-Progress WP2&3: presented by Joeri & Gurnoor	14:05
+##Progress WP2&3: presented by Joeri & Gurnoor	14:05
 > UP UNTIL NOW:
 Ppt slides on Github
 :. 2 posters @ health-ri 2020
@@ -118,11 +115,7 @@ c) ethnicity can be renamed sa “population”
 :. See presentation on Github
 :. Lennart suggests interoperable variant descriptions, and has 3 reference implementation projects to point to
 
-
-
-
-
-Progress WP4: presented by Daphne 			15:00
+##Progress WP4: presented by Daphne 			15:00
 > UP UNTIL NOW:
 Ppt slides on Github
 - variety of roles from WP members help to shape this in the right way with regards to the different point of views and needs; legal expert is missing with respect to all the peers
@@ -142,8 +135,6 @@ Ppt slides on Github
 - Patrick remarks that local research nurses could be facilitated to convert the analogue forms to the digital version
 - if NKI and PMC (and others) would send their forms to WP4, then they could receive a machine actionable form that could evaluated and subsequently piloted
 - Jeroen remarks that a legal expert should assess that the transformation from analogue to digital is sufficient enough (to hold their legal power; with regards to METC etc. in the future too) TO FACILITATE findability and not necessarily the access (= context for legal assessment)
-- 
-
 
 > ADDITIONAL:
 - discussion about semantic model and application in this project:
@@ -157,10 +148,7 @@ Ppt slides on Github
 :. Lennart remarks that dynamic and withdrawn consent are different things
 :. Terry confirms that it is a good idea to have a fixed and flexible part of this IC model
 
-
-
-
-WP5 Lennart Johanson
+##WP5 Lennart Johanson
  What has been done:
 Use cases for technical solutions for reference verifications
 -diagnostic ngs workflow: harmonised NGS workflow		
@@ -191,9 +179,6 @@ David can be done in any other way as well, lennart yes
 Lennart, we have to determine  when it is sufficiently equal
 
 Jeroen: NIPT be a good test case
-
-
-
 
 Because of shortage of time Marielle asks 15.45 what needs to be prioritized from the agenda. Lennart states he needs only a few minutes more.
 
